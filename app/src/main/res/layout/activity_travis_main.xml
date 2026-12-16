@@ -59,7 +59,7 @@
                 android:background="@drawable/bg_trv_card"
                 android:backgroundTint="@null"
                 android:stateListAnimator="@null"
-                android:allCaps="false"
+                android:textAllCaps="false"
                 android:letterSpacing="0.05" />
 
             <Button
@@ -74,7 +74,7 @@
                 android:background="@drawable/bg_trv_card"
                 android:backgroundTint="@null"
                 android:stateListAnimator="@null"
-                android:allCaps="false"
+                android:textAllCaps="false"
                 android:letterSpacing="0.05" />
         </LinearLayout>
     </RelativeLayout>
@@ -186,7 +186,7 @@
                 android:textSize="15sp"
                 android:textStyle="bold"
                 android:letterSpacing="0.12"
-                android:allCaps="false"
+                android:textAllCaps="false"
                 android:background="@drawable/bg_trv_btn_primary"
                 android:backgroundTint="#86EFAC"
                 android:stateListAnimator="@null" />
