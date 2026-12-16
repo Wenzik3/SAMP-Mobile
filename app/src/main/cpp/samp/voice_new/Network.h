@@ -1,7 +1,7 @@
 #pragma once
 
 #include <deque>
-#include "RakNet/BitStream.h"
+#include "raknet/BitStream.h"
 #include "../vendor/RakNet/RakClient.h"
 
 #include "include/SPSCQueue.h"
