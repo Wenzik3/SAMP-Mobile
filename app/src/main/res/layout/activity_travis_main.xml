@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_trv_main"
+    android:padding="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:layout_alignParentStart="true">
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TRAVIS RP"
+                android:textColor="#F8FAFC"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:id="@+id/subtitleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MOBILE LAUNCHER • SAMP 0.3.7"
+                android:textColor="#64748B"
+                android:textSize="11sp"
+                android:letterSpacing="0.12"
+                android:layout_marginTop="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_alignParentEnd="true">
+
+            <Button
+                android:id="@+id/btnVk"
+                android:layout_width="145dp"
+                android:layout_height="44dp"
+                android:text="ВКОНТАКТЕ"
+                android:textColor="#CBD5E1"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_trv_card"
+                android:backgroundTint="@null"
+                android:stateListAnimator="@null"
+                android:allCaps="false"
+                android:letterSpacing="0.05" />
+
+            <Button
+                android:id="@+id/btnTg"
+                android:layout_width="125dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="10dp"
+                android:text="TELEGRAM"
+                android:textColor="#CBD5E1"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_trv_card"
+                android:backgroundTint="@null"
+                android:stateListAnimator="@null"
+                android:allCaps="false"
+                android:letterSpacing="0.05" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#233354"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <LinearLayout
+            android:id="@+id/leftColumn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@drawable/bg_trv_card"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ИГРОВОЙ НИКНЕЙМ"
+                android:textColor="#94A3B8"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/nicknameInput"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_trv_input"
+                android:hint="Имя_Фамилия"
+                android:textColor="#F8FAFC"
+                android:textColorHint="#64748B"
+                android:textSize="15sp"
+                android:singleLine="true"
+                android:inputType="text"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:selectAllOnFocus="true"
+                android:importantForAutofill="no" />
+
+            <TextView
+                android:id="@+id/cacheStatusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="● Кэш игры не проверен"
+                android:textColor="#FBBF24"
+                android:textSize="12sp"
+                android:layout_marginTop="14dp" />
+
+            <TextView
+                android:id="@+id/cachePathText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Путь кэша: /storage/emulated/0/GTA/"
+                android:textColor="#64748B"
+                android:textSize="10sp"
+                android:layout_marginTop="5dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#233354"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="18dp" />
+
+            <TextView
+                android:id="@+id/serverNameText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Travis RolePlay | Server 01"
+                android:textColor="#F8FAFC"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/serverIpText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IP: 178.130.53.123:1153"
+                android:textColor="#94A3B8"
+                android:textSize="12sp"
+                android:layout_marginTop="7dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="ИГРАТЬ"
+                android:textColor="#052E16"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"
+                android:allCaps="false"
+                android:background="@drawable/bg_trv_btn_primary"
+                android:backgroundTint="#86EFAC"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rightColumn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="14dp"
+            android:orientation="vertical">
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
